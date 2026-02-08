@@ -49,7 +49,7 @@ Set it and forget it. The system holds the connection in a holding pattern (Sile
 
 ## [ INTERFACE PREVIEW ]
 
-<img src="https://github.com/woodfantasy/GLACE/blob/main/Glace.png?text=App+Interface+Preview" width="100%" alt="App Interface">
+<img src="https://github.com/woodfantasy/GLACE/blob/main/Glace.png?text=App+Interface+Preview" width="400" alt="App Interface">
 
 </div>
 
