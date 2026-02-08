@@ -53,3 +53,8 @@ To the fullest extent permitted by law, GLACÉ shall not be liable for any indir
 
 ## 9. Changes to Terms
 We reserve the right to modify these Terms at any time. We will notify you of any changes by posting the new Terms on this page. Your continued use of the App after any such changes constitutes your acceptance of the new Terms.
+
+## 10. Contact Us
+If you have any questions about our privacy practices, please contact us at:
+
+* **Email:** [woodfantasy@gmail.com]
