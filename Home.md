@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/woodfantasy/GLACE/blob/main/logo.png?text=GLACÉ" width="100%" alt="GLACÉ Banner">
+<img src="https://github.com/woodfantasy/GLACE/blob/main/logo.png?text=GLACÉ" width="120" alt="GLACÉ Banner">
 
 # GLACÉ_
 
