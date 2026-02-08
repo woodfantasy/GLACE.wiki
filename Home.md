@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://via.placeholder.com/800x400/000000/00FFFF?text=GLACÉ" width="100%" alt="GLACÉ Banner">
+<img src="https://github.com/woodfantasy/GLACE/blob/main/logo.png?text=GLACÉ" width="100%" alt="GLACÉ Banner">
 
 # GLACÉ_
 
@@ -9,7 +9,11 @@
 
 ---
 
-[![Download on the App Store](https://img.shields.io/badge/Download_on_the-App_Store-black?style=for-the-badge&logo=apple)](YOUR_APP_STORE_LINK_HERE)
+<p align="center">
+  <a href="https://apps.apple.com/app/id6758888386">
+    <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="50">
+  </a>
+</p>
 
 <br><br>
 
@@ -45,7 +49,7 @@ Set it and forget it. The system holds the connection in a holding pattern (Sile
 
 ## [ INTERFACE PREVIEW ]
 
-<img src="https://via.placeholder.com/900x500/111111/333333?text=App+Interface+Preview+(Upload+Your+Screenshots)" width="100%" alt="App Interface">
+<img src="https://github.com/woodfantasy/GLACE/blob/main/Glace.png?text=App+Interface+Preview" width="100%" alt="App Interface">
 
 </div>
 
